@@ -1,0 +1,1 @@
+Extraia os arquivos, envie a um repositório GitHub, conecte-o ao Render como Blueprint e publique. Compartilhe o endereço HTTPS gerado. Alunos: Jogar online > Criar sala ou Entrar. O HTML também funciona offline. Salas em memória são perdidas ao reiniciar o servidor.
